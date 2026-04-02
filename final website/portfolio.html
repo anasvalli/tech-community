@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A portfolio showcasing my web development projects and technical work.">
+  <title>Tech Portfolio | Projects</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header" role="banner">
+    <nav class="container nav-container" aria-label="Main navigation">
+      <a href="index.html" class="nav-logo" aria-label="Tech Portfolio Home">
+        <span class="nav-logo-icon" aria-hidden="true">&lt;/&gt;</span>
+        TechPortfolio
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="resume.html">Experience</a></li>
+        <li><a href="portfolio.html" class="active" aria-current="page">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="section" aria-labelledby="portfolio-heading">
+      <div class="container fade-in">
+        <div class="text-center">
+          <span class="hero-subtitle">My Work</span>
+          <h1 id="portfolio-heading">Featured Projects</h1>
+          <p class="text-muted max-w-600">
+            A collection of applications, websites, and tools I've built to solve real problems and explore new technologies.
+          </p>
+        </div>
+
+        <div class="portfolio-grid stagger">
+          <!-- Project 1 -->
+          <article class="portfolio-item fade-in">
+            <img src="https://via.placeholder.com/600x400/0052D4/FFFFFF?text=EcoTrack+App" alt="Screenshot of EcoTrack application dashboard" class="portfolio-img" loading="lazy">
+            <div class="portfolio-content">
+              <h3>EcoTrack Dashboard</h3>
+              <p class="text-muted">A full-stack web application designed for users to monitor their daily carbon footprint. Includes interactive charts and community leaderboards.</p>
+              <div class="portfolio-tags" aria-label="Technologies used">
+                <span class="tag">React</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">MongoDB</span>
+                <span class="tag">Chart.js</span>
+              </div>
+              <div class="portfolio-links">
+                <a href="#" class="btn btn-primary btn-sm">Live Demo</a>
+                <a href="#" class="btn btn-outline btn-sm">Source Code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="portfolio-item fade-in">
+            <img src="https://via.placeholder.com/600x400/121b2f/6FB1FC?text=DevMatch" alt="DevMatch landing page" class="portfolio-img" loading="lazy">
+            <div class="portfolio-content">
+              <h3>DevMatch platform</h3>
+              <p class="text-muted">A social platform connecting junior developers with open-source repositories suitable for their skill level. Includes GitHub API integration.</p>
+              <div class="portfolio-tags" aria-label="Technologies used">
+                <span class="tag">Vue.js</span>
+                <span class="tag">Express</span>
+                <span class="tag">PostgreSQL</span>
+              </div>
+              <div class="portfolio-links">
+                <a href="#" class="btn btn-primary btn-sm">Live Demo</a>
+                <a href="#" class="btn btn-outline btn-sm">Source Code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="portfolio-item fade-in">
+            <img src="https://via.placeholder.com/600x400/4364F7/FFFFFF?text=CSS+Library" alt="CSS Library documentation" class="portfolio-img" loading="lazy">
+            <div class="portfolio-content">
+              <h3>Glass UI Component Library</h3>
+              <p class="text-muted">A lightweight, modern CSS framework specializing in glassmorphism designs. Built from scratch with CSS variables and flexbox.</p>
+              <div class="portfolio-tags" aria-label="Technologies used">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">a11y</span>
+              </div>
+              <div class="portfolio-links">
+                <a href="#" class="btn btn-primary btn-sm">Documentation</a>
+                <a href="#" class="btn btn-outline btn-sm">Source Code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="portfolio-item fade-in">
+            <img src="https://via.placeholder.com/600x400/0a0f1d/4364F7?text=CLI+Tool" alt="Command line interface" class="portfolio-img" loading="lazy">
+            <div class="portfolio-content">
+              <h3>Boilerplate Generator CLI</h3>
+              <p class="text-muted">A command-line tool written in Python that scaffolds out standardized project directories and configuration files for new developers.</p>
+              <div class="portfolio-tags" aria-label="Technologies used">
+                <span class="tag">Python</span>
+                <span class="tag">Click</span>
+                <span class="tag">PyTest</span>
+              </div>
+              <div class="portfolio-links">
+                <a href="#" class="btn btn-outline btn-sm w-100 text-center">View on GitHub</a>
+              </div>
+            </div>
+          </article>
+          
+        </div>
+      </div>
+    </section>
+    
+    <section class="section text-center bg-alt">
+      <div class="container fade-in">
+        <h2>Want to see more of my code?</h2>
+        <p class="mb-2 text-muted">Check out my GitHub profile to see my latest commits and open-source contributions.</p>
+        <a href="https://github.com" class="btn btn-outline" target="_blank" rel="noopener">Visit My GitHub</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <a href="index.html" class="nav-logo mb-1">
+            <span aria-hidden="true">&lt;/&gt;</span> TechPortfolio
+          </a>
+          <p class="text-muted max-w-300">
+            Designed for creating an impact in the tech community.
+          </p>
+        </div>
+        <div>
+          <ul class="footer-links" aria-label="Social media profiles">
+            <li><a href="https://github.com" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://twitter.com" target="_blank" rel="noopener">Twitter</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2024 TechPortfolio. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

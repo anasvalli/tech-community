@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn more about my background, interests, and passion for technology.">
+  <title>Tech Portfolio | About Me</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header" role="banner">
+    <nav class="container nav-container" aria-label="Main navigation">
+      <a href="index.html" class="nav-logo" aria-label="Tech Portfolio Home">
+        <span class="nav-logo-icon" aria-hidden="true">&lt;/&gt;</span>
+        TechPortfolio
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active" aria-current="page">About Me</a></li>
+        <li><a href="resume.html">Experience</a></li>
+        <li><a href="portfolio.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="about-hero fade-in" aria-labelledby="about-hero-heading">
+      <div class="container">
+        <h1 id="about-hero-heading" class="text-white">About Me</h1>
+        <p class="text-muted max-w-600 fs-xl">
+          Discover my journey into technology, my personal interests, and what drives me to code.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="story-heading">
+      <div class="container grid-2 align-items-center">
+        <div class="fade-in">
+          <img src="https://via.placeholder.com/600x400/121b2f/6FB1FC?text=Coding+in+Action" alt="Developer coding at desk" class="border-radius-main border-main">
+        </div>
+        <div class="fade-in">
+          <span class="hero-subtitle">My Story</span>
+          <h2 id="story-heading">From Curiosity to Code</h2>
+          <p class="mb-1 text-muted">
+            My journey began when I first learned how the internet works. That initial spark of curiosity quickly snowballed into a profound passion for web development and software engineering. I love taking complex problems and turning them into simple, elegant, and intuitive digital experiences.
+          </p>
+          <p class="mb-2 text-muted">
+            When I'm not writing code, you can find me exploring the outdoors, attending local tech meetups, or contributing to open-source projects. I believe in giving back to the tech community that helped me learn and grow.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-alt" aria-labelledby="interests-heading">
+      <div class="container">
+        <div class="text-center fade-in mb-2">
+          <h2 id="interests-heading">What I Love Doing</h2>
+          <p class="text-muted">Beyond the IDE, here are a few things that keep me inspired.</p>
+        </div>
+        
+        <div class="grid-3 fade-in stagger">
+          <div class="card text-center">
+            <div class="about-interests-icon">🎧</div>
+            <h3>Tech Podcasts</h3>
+            <p class="text-muted">I continuously consume knowledge. Listening to industry leaders discuss architectural patterns and future web standards is my favorite pastime.</p>
+          </div>
+          <div class="card text-center">
+            <div class="about-interests-icon">🎮</div>
+            <h3>Game Development</h3>
+            <p class="text-muted">I dabble in building small indie games in Unity and Godot. It helps me think differently about state management and performance.</p>
+          </div>
+          <div class="card text-center">
+            <div class="about-interests-icon">🪴</div>
+            <h3>Indoor Gardening</h3>
+            <p class="text-muted">Just like writing code, plants need patience and the right environment to thrive. It’s my way of disconnecting and staying grounded.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <a href="index.html" class="nav-logo mb-1">
+            <span aria-hidden="true">&lt;/&gt;</span> TechPortfolio
+          </a>
+          <p class="text-muted max-w-300">
+            Designed for creating an impact in the tech community.
+          </p>
+        </div>
+        <div>
+          <ul class="footer-links" aria-label="Social media profiles">
+            <li><a href="https://github.com" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://twitter.com" target="_blank" rel="noopener">Twitter</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2024 TechPortfolio. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
